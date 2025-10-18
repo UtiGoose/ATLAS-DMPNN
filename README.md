@@ -6,7 +6,7 @@ This paper introduces ATLAS-DMPNN (Attention-guided Topological Location-Aware S
 
 ## Paper Acceptance Status
 
-The paper has been accepted at [Conference Name], but it has not yet been published.
+The paper has been accepted at the **2025 NTCI** conference but has not yet been published.
 
 ## Citation Format
 
@@ -16,8 +16,8 @@ If you are referencing this paper, please use the following BibTeX format:
 @inproceedings{Lin2025ATLAS-DMPNN,
   author    = {Shanxian Lin and Guodong Cui and Cheng Tang and Chaofeng Zhang and Yuichi Nagata and Haichuan Yang},
   title     = {ATLAS-DMPNN: An Attention-Guided Topological Framework for Enhanced ADMET Property Prediction},
-  booktitle = {Proceedings of [Conference Name]},
+  booktitle = {Proceedings of the 2025 NTCI},
   year      = {2025},
   status    = {Accepted},
-  note      = {Available at: https://github.com/yourusername/your-repo},
+  note      = {Available at: https://github.com/UtiGoose/ATLAS-DMPNN.git},
 }
